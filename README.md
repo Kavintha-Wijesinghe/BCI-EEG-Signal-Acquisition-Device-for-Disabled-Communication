@@ -1,4 +1,15 @@
-# BCI-EEG-Signal-Acquisition-Device-for-Disabled-Communication
+# EEG Brain–Computer Interface | Assistive Communication Research
+
+An electronic engineering research project exploring EEG acquisition, signal processing and SSVEP-based interaction for assistive communication.
+
+## Project scope
+
+This is a research prototype, not a clinically validated medical device. Hardware safety and classification performance require appropriate independent validation.
+
+The implementation notes below describe the original project. Setup and live performance have not been independently retested during this documentation update.
+
+---
+
 
 ## Overview
 
@@ -18,8 +29,8 @@ This project focuses on the design and development of an EEG-based Brain-Compute
 ### 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/EEG-BCI-System.git
-cd EEG-BCI-System
+git clone https://github.com/Kavintha-Wijesinghe/BCI-EEG-Signal-Acquisition-Device-for-Disabled-Communication.git
+cd BCI-EEG-Signal-Acquisition-Device-for-Disabled-Communication
 ```
 
 ### 2. Microcontroller Setup (ESP32)
