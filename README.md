@@ -2,6 +2,13 @@
 
 **Engineering portfolio | Signal processing, embedded systems and assistive interface research.**
 
+## Project demonstration
+
+[![Watch EEG Brain-Computer Interface project demonstration](https://img.youtube.com/vi/GQkfL6G4WHI/hqdefault.jpg)](https://www.youtube.com/watch?v=GQkfL6G4WHI)
+
+**[Watch the project demonstration on YouTube](https://www.youtube.com/watch?v=GQkfL6G4WHI)**
+
+
 ## Project at a glance
 
 ```mermaid
