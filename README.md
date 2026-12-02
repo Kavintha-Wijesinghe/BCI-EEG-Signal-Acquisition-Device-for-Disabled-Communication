@@ -1,5 +1,22 @@
 # EEG Brain–Computer Interface | Assistive Communication Research
 
+**Engineering portfolio | Signal processing, embedded systems and assistive interface research.**
+
+## Project at a glance
+
+```mermaid
+flowchart LR
+    A["EEG acquisition"] --> B["Filtering and FFT features"] --> C["Classification and interface concept"]
+```
+
+*High-level workflow derived from the project documentation, not a runtime trace.*
+
+## Scope and validation
+
+Documented research architecture, not a validated medical device; do not connect experimental hardware to people without appropriate electrical safety review. Existing implementation and setup notes are retained below. No new performance measurements are claimed.
+
+---
+
 An electronic engineering research project exploring EEG acquisition, signal processing and SSVEP-based interaction for assistive communication.
 
 ## Project scope
